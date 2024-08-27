@@ -34,7 +34,17 @@
           height: 100%;
       }
   </style>
-
+  <style>
+    /* Add any custom styles for the player here */
+    #player-container-wide {
+        width: 800px;
+        height: 400px;
+    }
+    model-viewer-wide {
+        width: 100%;
+        height: 50%;
+    }
+</style>
  
 </head>
 
@@ -109,19 +119,29 @@
         </center>
       </td>
   </table> -->
-  <div style="width: 50%; margin: 0 auto;" id="player-container">
-    <model-viewer src="smtdmp.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" auto-rotate auto-rotate-delay="500" rotation-per-second="30deg">
+  <div style="margin: 0 auto;" id="player-container">
+    <model-viewer src="smtdmp.glb" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" auto-rotate auto-rotate-delay="500" rotation-per-second="30deg">
     </model-viewer>
   </div>
 
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <!-- <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script> -->
   
+  <div style="margin: 0 auto;" id="player-container-wide">
+    <model-viewer src="with_racket2.glb" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" auto-rotate auto-rotate-delay="500" rotation-per-second="30deg" camera-orbit="auto auto 0m" camera-target="-0.01m 0.0m -0.05m">
+    </model-viewer>
+  </div>
+  
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+
   <p>
     </p><div class="row">
       <img src="./OmniRing_files/hw.png" style="width:100%; padding-top:35px;">
     </div>
   <p></p>
 </div>
+
+
+
 
 <br>
 

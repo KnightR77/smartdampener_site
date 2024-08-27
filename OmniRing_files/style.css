@@ -2,9 +2,9 @@
 
  
 body {
-	background: #23282d;
+	background: #111b27;
 	/* color: #f7f7f7;*/
-	color: #b5b5b5;
+	color: #f9f2e8;
     font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif; 
     font-weight: 300;
 	font-size:18px;
@@ -20,12 +20,12 @@ h1 {
 /* Hyperlinks */
 
 a:link {
-  color: #0d4580;
+  color: #5383bf;
   text-decoration: none;
 }
 
 a:visited {
-  color: #0d4580;
+  color: #314e72;
   text-decoration: none;
 }
 
@@ -51,8 +51,8 @@ a:hover {
 	/* border: none; */
 	text-align: center;
 	padding: 1em 1em 1em 1em; /* top, right, bottom, left */
-	color: #b5b5b5;
-	background: #23282d;
+	color: #f9f2e8;
+	background: #111b27;
 }
 
 
@@ -64,8 +64,8 @@ a:hover {
 	/* border: none; */
 	text-align: left;
 	padding: 1em 1em 1em 1em; /* top, right, bottom, left */
-	color: #b5b5b5;
-	background: #23282d;
+	color: #f9f2e8;
+	background: #111b27;
 }
 
 /* Three image containers (use 25% for four, and 50% for two, etc) */
