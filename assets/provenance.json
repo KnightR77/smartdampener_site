@@ -1,0 +1,18 @@
+{
+  "source": "https://www.cse.psu.edu/~mkg31/projects/smartdampener/",
+  "asset_base": "https://www.cse.psu.edu/~mkg31/projects/smartdampener/sd_res/",
+  "retrieved": "2026-11-30",
+  "original_assets": [
+    "banner.png",
+    "hw.png",
+    "application.png",
+    "demo.mp4",
+    "smtdmp.draco.glb",
+    "with_racket2.draco.glb"
+  ],
+  "notes": "Original media retained locally without transformations. Both GLBs retain their original names and bytes. demo-web.mp4 is an H.264/AAC web encode of demo.mp4 (CRF 26, faststart); demo-poster.jpg is extracted at 2 seconds. favicon.svg is a new site icon.",
+  "glb_sha256": {
+    "smtdmp.draco.glb": "56da5dbb5f977ff2de62e26bb2f61fdc62fc1840caa5dbef6044378e47c40587",
+    "with_racket2.draco.glb": "0784e05d3b686e660989f4bb413ebc54e0ce9dbe7dc0f8cf0ac8f0368ec7f8f7"
+  }
+}

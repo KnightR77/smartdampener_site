@@ -1,0 +1,16 @@
+.tools/
+outputs/
+dist/
+*.tar.gz
+__pycache__/
+assets/original.html
+assets/original.css
+assets/iring-reference.html
+assets/iring-reference.css
+
+assets/demo.mp4
+
+# Local hosting metadata and editor/system files
+.openai/
+.DS_Store
+Thumbs.db
